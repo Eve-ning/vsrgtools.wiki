@@ -16,7 +16,6 @@ Conditions:
 
 ## Variables
 
-Motion takes into account a few variables
 - **difference** 
 - **pair** 
     - **direction**
